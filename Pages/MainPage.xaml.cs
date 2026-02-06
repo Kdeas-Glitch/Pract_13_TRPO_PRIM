@@ -56,6 +56,10 @@ namespace Pract_12.Pages
             }
         }
 
+        private void Add_Group(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new GroupList());
+        }
     }
 
 }

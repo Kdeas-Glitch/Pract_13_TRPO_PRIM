@@ -469,3 +469,7 @@ C:\Users\HardShop\Desktop\Projects\Pract_12_TRPO\obj\Debug\net8.0-windows\refint
 C:\Users\HardShop\Desktop\Projects\Pract_12_TRPO\obj\Debug\net8.0-windows\Pract_12.pdb
 C:\Users\HardShop\Desktop\Projects\Pract_12_TRPO\obj\Debug\net8.0-windows\Pract_12.genruntimeconfig.cache
 C:\Users\HardShop\Desktop\Projects\Pract_12_TRPO\obj\Debug\net8.0-windows\ref\Pract_12.dll
+C:\Users\HardShop\Desktop\Projects\Pract_12_TRPO\obj\Debug\net8.0-windows\Pages\GroupList.g.cs
+C:\Users\HardShop\Desktop\Projects\Pract_12_TRPO\obj\Debug\net8.0-windows\Pages\GroupForm.g.cs
+C:\Users\HardShop\Desktop\Projects\Pract_12_TRPO\obj\Debug\net8.0-windows\Pages\GroupForm.baml
+C:\Users\HardShop\Desktop\Projects\Pract_12_TRPO\obj\Debug\net8.0-windows\Pages\GroupList.baml

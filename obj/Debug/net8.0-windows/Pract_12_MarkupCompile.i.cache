@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 C:\Users\HardShop\Desktop\Projects\Pract_12_TRPO\App.xaml
-3-771358251
+5-650864776
 22-1910011856
-282031933294
+42-684123332
 2311618944570
-MainWindow.xaml;Pages\MainPage.xaml;Pages\StudentFormPage.xaml;
+MainWindow.xaml;Pages\GroupForm.xaml;Pages\GroupList.xaml;Pages\MainPage.xaml;Pages\StudentFormPage.xaml;
 
 True
 

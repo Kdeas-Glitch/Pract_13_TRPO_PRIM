@@ -23,6 +23,7 @@
         <StackPanel Orientation="Horizontal">
             <Button Click="go_form">Добавить</Button>
             <Button Click="remove">Удалить</Button>
+            <Button Click="Add_Group">Добавить Группу</Button>
         </StackPanel>
         <ListView Grid.Row="1"
 ItemsSource="{Binding service.Students}"
@@ -37,6 +38,16 @@ SelectedItem="{Binding student}">
                             <TextBlock Text="{Binding MiddleName}"/>
                             <TextBlock Text="{Binding Birthday, StringFormat=
 {}{0:dd.MM.yyyy}}"/>
+                            <TextBlock>Паспорт</TextBlock>
+                            <TextBlock><Run Text="Серия: "/>
+                                <Run Text="{Binding Passport.Series}"/>
+                                <Run Text="Номер: "/>
+                                <Run Text="{Binding Passport.Number}"/>
+                                <TextBlock>
+                                <Run Text="Группа: "/>
+                                <Run Text="{Binding Group.Title}"/>
+                                </TextBlock>       
+                            </TextBlock>
                         </StackPanel>
                     </StackPanel>
                 </DataTemplate>
